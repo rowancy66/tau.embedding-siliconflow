@@ -1,0 +1,8 @@
+{
+  "connection.title": "连接",
+  "connection.description": "笔记内容会发送到硅基流动生成向量。API Key 可在控制台的「API 密钥」页面创建。",
+  "connection.console": "硅基流动控制台",
+  "connection.apiKey": "API Key",
+  "connection.baseUrl": "模型地址",
+  "connection.baseUrlHint": "硅基流动固定为 https://api.siliconflow.cn/v1，无需改动；写到 /v1 为止。"
+}
