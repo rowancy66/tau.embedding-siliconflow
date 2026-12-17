@@ -1,0 +1,8 @@
+{
+  "connection.title": "連線",
+  "connection.description": "筆記內容會傳送至矽基流動產生向量。API Key 可在控制台的「API 金鑰」頁面建立。",
+  "connection.console": "矽基流動控制台",
+  "connection.apiKey": "API Key",
+  "connection.baseUrl": "模型位址",
+  "connection.baseUrlHint": "矽基流動固定為 https://api.siliconflow.cn/v1，無需改動；寫到 /v1 為止。"
+}
