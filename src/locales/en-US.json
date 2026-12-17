@@ -1,0 +1,8 @@
+{
+  "connection.title": "Connection",
+  "connection.description": "Note content is sent to SiliconFlow to generate vectors. Create an API Key on the API Keys page of the console.",
+  "connection.console": "SiliconFlow console",
+  "connection.apiKey": "API Key",
+  "connection.baseUrl": "Model endpoint",
+  "connection.baseUrlHint": "For SiliconFlow this is always https://api.siliconflow.cn/v1 — keep the /v1 suffix."
+}
