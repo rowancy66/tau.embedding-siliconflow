@@ -1,0 +1,26 @@
+{
+  "id": "tau.embedding-siliconflow",
+  "name": "硅基流动嵌入",
+  "description": "用硅基流动的嵌入模型为笔记建立语义索引，支持 BGE-M3 等免费模型。",
+  "categories": ["ai"],
+  "keywords": ["硅基流动", "SiliconFlow", "嵌入", "向量", "BGE", "语义检索"],
+  "locales": ["zh-CN", "zh-TW", "en-US"],
+  "i18n": {
+    "zh-TW": {
+      "name": "矽基流動嵌入",
+      "description": "用矽基流動的嵌入模型為筆記建立語意索引，支援 BGE-M3 等免費模型。",
+      "keywords": ["矽基流動", "SiliconFlow", "嵌入", "向量", "BGE", "語意檢索"]
+    },
+    "en-US": {
+      "name": "SiliconFlow Embeddings",
+      "description": "Index your notes for semantic search with SiliconFlow embedding models, including free BGE models.",
+      "keywords": ["SiliconFlow", "embedding", "vector", "BGE", "semantic search"]
+    }
+  },
+  "version": "0.1.0",
+  "targets": {
+    "desktop": {
+      "minAppVersion": "0.77.0"
+    }
+  }
+}
